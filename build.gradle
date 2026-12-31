@@ -35,7 +35,7 @@ dependencies {
 
 	implementation 'org.apache.tika:tika-core:4.2.0'
 	implementation 'org.apache.tika:tika-parsers:4.2.0'
-	implementation 'org.apache.tika:tika-parsers-standard-package:4.2.0'
+	implementation 'org.apache.tika:tika-parsers-standard-package:4.3.0'
 	implementation 'org.apache.tika:tika-parser-sqlite3-package:4.2.0'
 	implementation 'org.apache.tika:tika-parser-scientific-package:4.2.0'
 
